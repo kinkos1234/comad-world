@@ -3,6 +3,7 @@
 코마드월드의 모든 스케줄 작업을 한 곳에서 본다. 현재 macOS `launchd`에 **`com.comad.*` plist 32개**가 있고 그중 **29개가 로드**되어 있다 (brain 파이프라인 12 + 자가발전 루프 12 + 기타 8 = 기존 31, 여기에 2026-09-03 신설 `transcript-archive` 1). 마지막 전수 점검: **2026-09-03** (headless 비용 감사 후속).
 
 미로드 3개: `threads-watch` (사용자가 2026-09-02 중단 — 플랜 대비 과중), `shop-brief`·`shop-closeout` (plist 만 있고 `launchctl` 에 없음 — 의도인지 확인 필요).
+2026-10-21 중단 2개: `ak-weekly`·`kakao-archive` (AK 운영진 단톡 불참 결정 — plist 를 `.disabled-20261021` 로 이름 바꿈, 위 개수 32 에서 빠진다).
 
 > **크로스플랫폼 진입점**: `brain/scripts/schedule-install.sh` — macOS는 `launchd`, Linux/WSL은 `cron`, Windows는 Task Scheduler로 라우팅. 자세한 설치·보안 주의사항은 [`brain/scripts/launchd/README.md`](../brain/scripts/launchd/README.md) 참고.
 > ⚠️ **plist 복구는 반드시 `brain/scripts/launchd/install.sh` 재실행으로** — 2026-04-30 마이그레이션 때 수기 plist 가 JSON 조각으로 손상돼 5종이 6주간 침묵 언로드된 사고가 있었다 (2026-06-11 복구). install.sh 가 관리하는 것은 A·B·C(ear-poll) 계열이고, D·E 계열 plist 는 각 스크립트 옆 문서가 관리한다.
@@ -81,14 +82,14 @@
 | 매주 화 09:41 | `com.comad.job-scan` | 구직 공고 주간 모니터링 (`loopy-era/bin/job-scan-weekly.sh`, `--model sonnet` + 서브에이전트 sonnet 고정 — 이전엔 서브에이전트가 opus-5 126턴). 기준 `~/.claude/.comad/job-scan/criteria.md`, 중복 방지 `seen.txt`. 신규 0건이면 침묵 |
 
 **계측 파일** (감사의 증거 데이터): `~/.claude/.comad/{memory-usage,hook-fires,sdk-usage,tool-durations}.tsv` + `results.tsv` (2026-09-03 부터 맨 끝 4열 `headless_tokens_24h`·`headless_usd_24h`·`interactive_tokens_24h`·`interactive_usd_24h` 추가 — 크론 효율은 headless_* 만 본다. `usd_24h` 는 대화형 cache_read 에 묻혀 지표로 못 쓴다).
-**cron-catchup 카탈로그** (`chrome-starting-page/data/comad-crons.json`): 2026-09-03 에 loopy-era·kb-sleep·auto-dream·nightly-audit·decision-digest·learn-weekly·job-scan·ak-weekly 8종 등재. 단 `plugins/comad.js` 의 scheduled 판정은 weekday `daily`·`monday` 만 인식하므로 일·화요일 잡은 그 줄을 확장하기 전까지 `not_scheduled` 로 보인다.
+**cron-catchup 카탈로그** (`chrome-starting-page/data/comad-crons.json`): 2026-09-03 에 loopy-era·kb-sleep·auto-dream·nightly-audit·decision-digest·learn-weekly·job-scan·ak-weekly 8종 등재(ak-weekly 는 2026-10-21 중단으로 제외 — 현재 7종). 단 `plugins/comad.js` 의 scheduled 판정은 weekday `daily`·`monday` 만 인식하므로 일·화요일 잡은 그 줄을 확장하기 전까지 `not_scheduled` 로 보인다.
 
 ## E. 기타 잡 (개인 운영·보관)
 
 | 주기 | 라벨 | 실행 대상 | 역할 · 상태 |
 |---|---|---|---|
-| 매주 일 10:17 | `com.comad.ak-weekly` | `~/.claude/.comad/bin/ak-weekly.sh` | AK 암묵지 위클리 생성 (`claude -p --model sonnet`, 36턴) → Discord 검수. 산출 `~/kakao-archive/agentkorea/review/weekly/` |
-| 매일 04:17 | `com.comad.kakao-archive` | `~/kakao-archive/agentkorea/tools/archive.sh` (homebrew bash) | 카톡 운영진방 복호 아카이브 (LLM 없음) |
+| 매주 일 10:17 | `com.comad.ak-weekly` | `~/.claude/.comad/bin/ak-weekly.sh` | AK 암묵지 위클리 생성 (`claude -p --model sonnet`, 36턴) → Discord 검수. 산출 `~/kakao-archive/agentkorea/review/weekly/`. **2026-10-21 사용자 중단(언로드)** — AK 운영진 단톡 불참 결정. plist 는 `com.comad.ak-weekly.plist.disabled-20261021` 로 이름을 바꿔 재부팅 뒤에도 로드되지 않는다 |
+| 매일 04:17 | `com.comad.kakao-archive` | `~/kakao-archive/agentkorea/tools/archive.sh` (homebrew bash) | 카톡 운영진방 복호 아카이브 (LLM 없음). **2026-10-21 사용자 중단(언로드)** — ak-weekly 와 같은 이유. plist 는 `com.comad.kakao-archive.plist.disabled-20261021`. 마지막 런 10-21 04:17 |
 | 매일 04:23 | `com.comad.codex-session-retention` | `~/.claude/.comad/bin/codex-session-retention.sh` | codex 세션 파일 보존기간 정리 (LLM 없음) |
 | 부팅 시 (RunAtLoad) | `com.comad.cron-catchup` | `brain/scripts/cron-catchup.sh` | 대시보드 API(`localhost:1111/api/comad/cron/status`)로 오늘 미발화 크론을 `launchctl kickstart`. 카탈로그 = `comad-crons.json` |
 | 07:23 · 19:23 | `com.comad.threads-watch` | `~/Programmer/01-comad/threads-watch/bin/watch.sh` | AI 계정 Threads 모니터링 → 판정(포스트 1건 = 1세션) → brain. **2026-09-02 사용자 중단(언로드)** — 월 2,584세션에 채택 high 0.1%, 수집 6시간/런이 한도 소진 사망 2건의 원인. plist 는 남아 있고 `launchctl list` 에 없음 |
