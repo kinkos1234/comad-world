@@ -220,6 +220,20 @@ One YAML change. Different feeds, different keywords, different categories, diff
 
 ---
 
+## Companion repositories
+
+- [Comad World Extensions](https://github.com/kinkos1234/comad-world-extensions) provides development hooks and 15 skills for project setup, review, QA and learning.
+- [Comad Studio](https://github.com/kinkos1234/comad-studio) provides six production skills for images, motion, slides, infographics, prototypes and brand packages.
+
+## Game development playbook
+
+[Comad Game Studio](docs/game-studio/README.md) is a Korean-language operating
+design for future game projects: production stages, quality gates, research
+sources, and reusable briefs, work orders, production records, and release
+checklists. It builds on a public AI game course curriculum and official engine
+and platform documentation. Game production integrations are proposed, not
+implemented; see the [adoption plan](docs/game-studio/adoption.md).
+
 ## Architecture
 
 ```
