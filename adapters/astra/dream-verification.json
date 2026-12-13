@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-09-10T11:33:03.375329+00:00",
+  "unit_tests": {
+    "passed": 49,
+    "failed": 0,
+    "command": "python3 -m unittest discover -s tests -q"
+  },
+  "preservation": {
+    "files_checked": 192,
+    "changed": []
+  },
+  "skill_validation": [
+    {
+      "skill": "comad-dream",
+      "status": "PASS"
+    },
+    {
+      "skill": "comad-memory",
+      "status": "PASS"
+    }
+  ],
+  "real_apply": {
+    "notes": 1,
+    "duplicate_merges": 0,
+    "semantic_merges": 0,
+    "compressions": 0,
+    "index_links_added": 1,
+    "run": "20260910T113132094308Z-0caa4027"
+  },
+  "search_sync": {
+    "indexed": 1
+  },
+  "install_id": "20260910T113132Z-9efb9e8d",
+  "remaining_package_changes": 0,
+  "desktop_dispatch": "NOT_VERIFIED",
+  "review": "docs/REVIEW-DREAM.md"
+}

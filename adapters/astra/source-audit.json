@@ -1,0 +1,18 @@
+{
+  "baseline_written": true,
+  "files": 109,
+  "drift": {
+    "added": [
+      "hooks/pre-tool-use/still-broken-edit-gate.sh",
+      "hooks/stop/t6-capture.sh",
+      "hooks/user-prompt-submit/still-broken-mode.sh",
+      "skills/comad-taste/references/anti-slop.md",
+      "skills/comad-taste/references/design-dna.md",
+      "skills/comad-taste/references/design-md-bridge.md",
+      "skills/comad-taste/references/taste-rubric.md"
+    ],
+    "removed": [],
+    "changed": []
+  },
+  "reference_issues": []
+}

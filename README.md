@@ -9,6 +9,8 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/Claude%20Code-compatible-blueviolet" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Codex-Astra-10A37F" alt="Codex">
+  <img src="https://img.shields.io/badge/Google%20Antigravity-Gemini-4285F4" alt="Google Antigravity">
   <img src="https://img.shields.io/badge/config--driven-yes-22D3EE" alt="Config Driven">
 </p>
 
@@ -84,9 +86,19 @@ Prerequisites: [Claude Code](https://docs.anthropic.com/en/docs/claude-code), [D
 ```bash
 git clone https://github.com/kinkos1234/comad-world.git && cd comad-world
 cp presets/ai-ml.yaml comad.config.yaml   # or web-dev / finance / biotech
-./install.sh                               # deps + Neo4j schema
+./install.sh                               # deps + Neo4j schema + 3-client adapters
+python3 adapters/install-all.py --doctor   # verify Claude Code + Codex + Antigravity parity
 cd brain && bun run setup && bun run mcp   # start MCP server
 zsh brain/scripts/schedule-install.sh      # OS-aware scheduler (below)
+```
+
+### Cross-Client Continuity (Frontier-Lean v2.0: Claude Code · Codex · Antigravity)
+
+Start in Claude Code, implement in Codex, and review/render in Google Antigravity by typing `"이어서 진행해"` (`continue`). [`adapters/`](adapters/README.md) deploys a single-source `<= 3.5 KB` constitutional rule set, 34 unified skills, deterministic `PreToolUse` physical guards (`destroy-gate`, `no-env-commit`, native `ask`/`force_ask` deploy confirmation), and a **3x3 memory bridge with Zero-LLM Auto-Checkpoints** (even unhanded window switches transfer live branch, `HEAD`, and dirty files in ~20ms).
+
+```bash
+python3 adapters/install-all.py --apply              # transactional sync across Claude, Codex, and Antigravity
+python3 adapters/install-all.py --doctor --outcomes  # verify SHA-256 parity, rule budgets, and 30d fix_ratio
 ```
 
 ### Scheduled jobs (cross-platform)

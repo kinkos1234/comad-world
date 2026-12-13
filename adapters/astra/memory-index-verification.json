@@ -1,0 +1,18 @@
+{
+  "sync": {
+    "sync": {
+      "inserted": 29,
+      "updated": 0,
+      "unchanged": 0,
+      "removed": 0
+    },
+    "cache": "~/.codex/.comad/astra/memory-index/3bfdecffdf8a2e5f9e8e6171.sqlite",
+    "source_files": 29,
+    "indexed": 29,
+    "last_sync": "2026-09-10T11:22:00.902116+00:00",
+    "warnings": []
+  },
+  "search_matches": 10,
+  "trace_verified": true,
+  "claude_sources_unchanged": true
+}

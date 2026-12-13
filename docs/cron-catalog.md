@@ -4,6 +4,7 @@
 
 미로드 3개: `threads-watch` (사용자가 2026-09-02 중단 — 플랜 대비 과중), `shop-brief`·`shop-closeout` (plist 만 있고 `launchctl` 에 없음 — 의도인지 확인 필요).
 2026-10-21 중단 2개: `ak-weekly`·`kakao-archive` (AK 운영진 단톡 불참 결정 — plist 를 `.disabled-20261021` 로 이름 바꿈, 위 개수 32 에서 빠진다).
+**2026-12-13 Frontier-Lean v2.0 정리 (13개 아카이브)**: 자가발전 루프(`loopy-era`, `auto-dream`, `nightly-audit`, `learn-weekly`, `decision-digest`, `evolve`, `evolve-monthly`, `entropy-audit`)와 비활성 잡(`threads-watch`, `shop-brief`, `shop-closeout`, `ci-healer`, `pr-review`) 등 13종을 `~/Library/LaunchAgents/Disabled-20261213/`(`restore.sh` 포함)로 분리 보관했다. 현재 활성 스케줄은 **A·B 수집·주간 벤치 파이프라인 + `ear-poll` + `kb-sleep` + `foresight` + `job-scan` + 보관 유틸(`codex-session-retention`, `transcript-archive`, `cron-catchup`)**만 유지하며, 하네스 상태 점검은 온디맨드 `python3 adapters/doctor.py --outcomes`로 대체했다.
 
 > **크로스플랫폼 진입점**: `brain/scripts/schedule-install.sh` — macOS는 `launchd`, Linux/WSL은 `cron`, Windows는 Task Scheduler로 라우팅. 자세한 설치·보안 주의사항은 [`brain/scripts/launchd/README.md`](../brain/scripts/launchd/README.md) 참고.
 > ⚠️ **plist 복구는 반드시 `brain/scripts/launchd/install.sh` 재실행으로** — 2026-04-30 마이그레이션 때 수기 plist 가 JSON 조각으로 손상돼 5종이 6주간 침묵 언로드된 사고가 있었다 (2026-06-11 복구). install.sh 가 관리하는 것은 A·B·C(ear-poll) 계열이고, D·E 계열 plist 는 각 스크립트 옆 문서가 관리한다.

@@ -1,0 +1,19 @@
+{
+  "cli_version": "0.154.0",
+  "returncode": 0,
+  "response_seen": true,
+  "events": [
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 28501,
+        "cached_input_tokens": 6400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "hook_warning": false,
+  "stderr_tail": "Reading additional input from stdin...\n2026-09-10T11:56:23.319678Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/\n2026-09-10T11:56:23.320048Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/\n2026-09-10T11:56:23.343417Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-09-10T11:56:23.344194Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n"
+}

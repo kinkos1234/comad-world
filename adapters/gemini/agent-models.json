@@ -1,0 +1,38 @@
+{
+  "tiers": {
+    "argon": {
+      "antigravity_model": "pro",
+      "fallback": "inherit",
+      "gemini_family": "gemini-4-argon",
+      "roles": [
+        "main-orchestrator",
+        "nexus-architect",
+        "volt-security-auditor",
+        "nexus-debugger:escalation",
+        "nexus-reviewer:high-risk"
+      ]
+    },
+    "neon": {
+      "antigravity_model": "flash",
+      "gemini_family": "gemini-4-neon",
+      "roles": [
+        "research",
+        "nexus-designer",
+        "comad-sleep",
+        "nexus-debugger:default",
+        "nexus-reviewer:default",
+        "comad-parallel:worker",
+        "browser"
+      ]
+    },
+    "hydrogen": {
+      "antigravity_model": "flash_lite",
+      "gemini_family": "gemini-4-hydrogen",
+      "roles": [
+        "comment-sicko",
+        "comad-routine",
+        "run_workflow:bulk-sweep"
+      ]
+    }
+  }
+}

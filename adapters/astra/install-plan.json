@@ -1,0 +1,802 @@
+{
+  "status": "plan",
+  "home": "~/.codex",
+  "changes": [
+    {
+      "path": "AGENTS.md",
+      "reason": "Replace legacy Comad rules; preserve other guidance"
+    },
+    {
+      "path": "hooks.json",
+      "reason": "Replace Comad-guard handlers; preserve other hooks"
+    },
+    {
+      "path": "hooks/comad-astra/lifecycle.py",
+      "reason": "Install native metadata-only lifecycle"
+    },
+    {
+      "path": "astra.config.toml",
+      "reason": "Add explicit Astra CLI profile"
+    },
+    {
+      "path": "skills/comad-app-prototype",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-evolve",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-handoff",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-image",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-infographic",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-init-project",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-learn",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-memory",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-motion",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-parallel",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-pptx",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-promote",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-qa-evidence",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-recall",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-sdd",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-second-opinion",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-sync",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-taste",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/harness-report",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/prompt-enhancer",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/autoresearch.bak-20260430T121212Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-app-prototype.bak-20260430T011037Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-app-prototype.bak-20260430T011702Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-app-prototype.bak-20260430T011821Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-app-prototype.bak-20260430T121212Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-image.bak-20260430T011037Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-image.bak-20260430T011702Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-image.bak-20260430T011821Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-image.bak-20260430T121212Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-infographic.bak-20260430T011037Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-infographic.bak-20260430T011702Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-infographic.bak-20260430T011821Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-infographic.bak-20260430T121212Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-learn.bak-20260430T121212Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-memory.bak-20260430T121212Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-motion.bak-20260430T011037Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-motion.bak-20260430T011702Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-motion.bak-20260430T011821Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-motion.bak-20260430T121212Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-parallel.bak-20260430T121212Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-pptx.bak-20260430T011037Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-pptx.bak-20260430T011702Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-pptx.bak-20260430T011821Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-pptx.bak-20260430T121212Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-qa-evidence.bak-20260430T121212Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/comad-second-opinion.bak-20260430T121212Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/prompt-enhancer.bak-20260430T011037Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/prompt-enhancer.bak-20260430T011702Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "skills/prompt-enhancer.bak-20260430T011821Z",
+      "reason": "Archive duplicate backup outside skill discovery"
+    },
+    {
+      "path": "agents/accessibility-tester.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/ad-security-reviewer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/agent-installer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/agent-organizer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/ai-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/angular-architect.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/api-designer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/api-documenter.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/architect-reviewer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/azure-infra-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/backend-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/blockchain-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/browser-debugger.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/build-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/business-analyst.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/chaos-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/cli-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/cloud-architect.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/code-mapper.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/code-reviewer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/competitive-analyst.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/compliance-auditor.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/content-marketer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/context-manager.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/cpp-pro.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/csharp-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/customer-success-manager.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/data-analyst.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/data-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/data-researcher.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/data-scientist.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/database-administrator.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/database-optimizer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/debugger.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/dependency-manager.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/deployment-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/devops-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/devops-incident-responder.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/django-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/docker-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/docs-researcher.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/documentation-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/dotnet-core-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/dotnet-framework-4.8-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/dx-optimizer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/electron-pro.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/elixir-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/embedded-systems.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/erlang-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/error-coordinator.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/error-detective.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/fintech-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/flutter-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/frontend-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/fullstack-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/game-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/git-workflow-manager.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/golang-pro.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/graphql-architect.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/incident-responder.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/iot-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/it-ops-orchestrator.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/java-architect.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/javascript-pro.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/knowledge-synthesizer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/kotlin-specialist.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/kubernetes-specialist.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/laravel-specialist.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/legacy-modernizer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/legal-advisor.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/llm-architect.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/m365-admin.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/machine-learning-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/market-researcher.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/mcp-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/microservices-architect.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/ml-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/mlops-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/mobile-app-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/mobile-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/multi-agent-coordinator.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/network-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/nextjs-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/nlp-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/payment-integration.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/penetration-tester.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/performance-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/performance-monitor.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/php-pro.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/platform-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/postgres-pro.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/powershell-5.1-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/powershell-7-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/powershell-module-architect.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/powershell-security-hardening.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/powershell-ui-architect.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/product-manager.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/project-manager.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/prompt-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/python-pro.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/qa-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/quant-analyst.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/rails-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/react-specialist.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/refactoring-specialist.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/research-analyst.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/reviewer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/risk-manager.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/rust-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/sales-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/scrum-master.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/search-specialist.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/security-auditor.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/security-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/seo-specialist.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/slack-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/spring-boot-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/sql-pro.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/sre-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/swift-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/task-distributor.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/technical-writer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/terraform-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/terragrunt-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/test-automator.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/tooling-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/trend-analyst.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/typescript-pro.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/ui-designer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/ui-fixer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/ux-researcher.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/volt-docker-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/volt-error-detective.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/volt-mcp-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/volt-nextjs-developer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/volt-performance-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/volt-prompt-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/volt-refactoring-specialist.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/volt-security-auditor.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/volt-terraform-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/volt-typescript-pro.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/vue-expert.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/websocket-engineer.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/windows-infra-admin.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/wordpress-master.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    },
+    {
+      "path": "agents/workflow-orchestrator.toml",
+      "reason": "Inherit parent model; keep role and reasoning"
+    }
+  ]
+}

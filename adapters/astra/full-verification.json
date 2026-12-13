@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-09-10T11:57:57.804239+00:00",
+  "skills": 27,
+  "unit_tests": {
+    "passed": 80,
+    "failed": 0,
+    "command": "python3 -m unittest discover -s tests -q"
+  },
+  "helpers": [
+    {
+      "script": "skills/comad-brand-factory/scripts/brand_package.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "skills/comad-ci-healer/scripts/healer.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "skills/comad-dream/scripts/dream.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "skills/comad-foresight/scripts/report.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "skills/comad-learn/scripts/learn.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "skills/comad-memory/scripts/knowledge.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "skills/comad-memory/scripts/memory.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "skills/comad-pr-review/scripts/review.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "skills/comad-sound/scripts/catalog.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "skills/harness-report/scripts/monitor.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "skills/harness-report/scripts/status.py",
+      "status": "PASS",
+      "exit_code": 0
+    }
+  ],
+  "upstream_preservation": {
+    "files_checked": 192,
+    "claude_changed": [],
+    "config_changed_paths": []
+  },
+  "live_checks": {
+    "github_repositories": 4,
+    "new_prs": 0,
+    "recent_failed_ci": 0,
+    "monitor_errors": 0,
+    "inherited_kb_active": 388,
+    "inherited_kb_embedded": 388,
+    "new_codex_facts": 2,
+    "local_semantic_matches": 2,
+    "learning_pending": 0,
+    "cli_version": "0.154.0",
+    "astra_response": "PASS",
+    "cli_stop_hook": "OBSERVED",
+    "desktop_hook_dispatch": "NOT_VERIFIED"
+  },
+  "automation": {
+    "id": "comad-pr-ci",
+    "status": "ACTIVE",
+    "interval_minutes": 15,
+    "weekly": "Monday 09:00 local due check",
+    "external_posting": false
+  },
+  "install_ids": [
+    "20260910T115144Z-0c079a0f",
+    "20260910T115540Z-0da36c44"
+  ]
+}

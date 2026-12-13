@@ -1,0 +1,7 @@
+{
+  "status": "installed",
+  "id": "20261022T120915Z-63fde74a",
+  "changed_paths": 1,
+  "backup": "~/.codex/.comad/astra/backups/20261022T120915Z-63fde74a",
+  "hook_trust": "Review /hooks in a new Codex session"
+}

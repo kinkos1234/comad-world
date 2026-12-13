@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "scope": "Comad Astra package installation and local verification; excludes trusted live hook dispatch and model quality benchmarking",
+  "timestamp": "2026-09-10T10:28:30.071185+00:00",
+  "verdict": "PASS",
+  "install_id": "20260910T102708Z-9938eda3",
+  "checks": {
+    "unit_tests": {
+      "command": "python3 -m unittest discover -s tests -v",
+      "status": "PASS",
+      "passed": 16,
+      "failed": 0
+    },
+    "skills": {
+      "validator": "installed skill-creator/scripts/quick_validate.py; PyYAML supplied only from temporary directory",
+      "status": "PASS",
+      "passed": 20,
+      "failed": 0
+    },
+    "source_audit": {
+      "status": "PASS",
+      "tracked_files": 109,
+      "reference_issues": 0,
+      "drift": {
+        "added": [],
+        "removed": [],
+        "changed": []
+      }
+    },
+    "installation": {
+      "status": "PASS",
+      "remaining_package_changes": 0,
+      "changed_paths": 199
+    },
+    "preservation": {
+      "status": "PASS",
+      "files": {
+        "~/.codex/config.toml": true,
+        "~/.claude/CLAUDE.md": true,
+        "~/.claude/settings.json": true
+      }
+    },
+    "native_profile_config": {
+      "status": "PASS",
+      "command": "codex -p astra mcp list --json",
+      "exit_code": 0,
+      "server_names": [
+        "comad-brain",
+        "computer-use",
+        "cua_repl",
+        "discord2",
+        "node_repl",
+        "pencil"
+      ],
+      "stderr": ""
+    },
+    "brain_connection": {
+      "status": "PASS",
+      "tool": "comad_brain_stats",
+      "observation": "existing server returned graph statistics; no database or server configuration changed"
+    },
+    "live_hook_dispatch": {
+      "status": "NOT_RUN",
+      "reason": "new hook definitions require user trust review and new-session dispatch; direct runtime tests passed"
+    }
+  },
+  "artifacts": [
+    ".second-opinion.md",
+    "skill-validation.json",
+    "install-plan.json",
+    "installed-status.json",
+    "source-manifest.json"
+  ],
+  "limitations": [
+    "This is an operating workflow migration, not a complete clone of Claude services, cron or data.",
+    "Model-specific quality improvement has not been benchmarked.",
+    "Hook trust is not modified by the installer."
+  ]
+}

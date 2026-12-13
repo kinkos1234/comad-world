@@ -1,0 +1,11 @@
+{
+  "expected": {
+    "project_comad_completion.md": "5fa58b72f4869d3deeb56a8fc21d0e2aeed731d95a7be28c2b02449051291805",
+    "MEMORY.md": "8baea83f537671877c6492abb6ff969dc586fd123b1c8a8ea5bdcb6e77dec81b",
+    "project_astra_memory.md": "6a44f2277abfb1143052775e8cfd16ea9873de1cea0c373a4adb158823162f7e"
+  },
+  "writes": {
+    "project_comad_completion.md": "---\nname: Astra Comad full migration\ntype: project\ndescription: 2026-09-10 전체 Comad 구현과 자동 운영 범위\n---\n\n# Astra Comad 전체 구현 — 2026-09-10\n\n- 유지보수 패키지 `astra/`에는 스킬 27개, 실행 helper 11개가 설치되어 있다. 통합 테스트80개와 스킬 구조 검증27개 통과.\n- 추가 기능: 브랜드 납품 패키징, 10관점 전략 분석, native 사진 편집, 로컬 음원 출처 검색/등록, PR 리뷰, CI 근거 조사·격리 수정 절차.\n- 사실·관계 지식은 원문 해시와 인용을 검증한다. 기존 로컬 Ollama 의미 검색과 공유 KB 읽기 전용 조회를 지원한다.\n- 사용자 승인 범위: 기존 네 저장소(one-k-web/thegongsi/VidGuide/comad-world)의 로컬 보고서만 자동 생성. 외부 댓글·PR·push·Discord 알림·소스 자동 수정은 비활성이다.\n- 앱 heartbeat `comad-pr-ci`는 15분 감시 및 월요일09시 이후 주간 학습을 묶는다. 한 thread에는 heartbeat 하나만 가능하므로 우회 cron이나 중복 일정을 만들지 않는다.\n- CLI0.147.0의 Astra 거절을0.154.0 업데이트로 해결했다. 동일 Astra 응답과 CLI Stop 호출은 실측 성공.\n- 기본 config의 훅 신뢰는 astra 프로필과 별개이다. 사용자가 기본 훅 신뢰를 완료했고, 현재 대화에 SessionStart 메모리 안내가 전달됐다(2026-09-10 21:06:57 KST). 이어 Stop 호출도21:07:29 KST에 관측됐다. 신뢰값을 직접 복사하지 않았다. 미래 예약 실행 관측과 모든 작업 품질 비교는 별도이다.\n\n근거: `astra/docs/COMPLETION-2026-09-10.md`, `astra/full-verification.json`, 앱 자동화 등록 결과. 우월한 작업 품질의 A/B 비교를 했다는 의미는 아니다.\n"
+  },
+  "archives": []
+}

@@ -1,0 +1,37 @@
+test_changed_handoff_does_not_overwrite_older_archive (test_memory_bridge.MemoryBridgeTests.test_changed_handoff_does_not_overwrite_older_archive) ... ok
+test_context_contains_paths_not_untrusted_memory_text (test_memory_bridge.MemoryBridgeTests.test_context_contains_paths_not_untrusted_memory_text) ... ok
+test_entrypoint_observation_failure_keeps_context (test_memory_bridge.MemoryBridgeTests.test_entrypoint_observation_failure_keeps_context) ... ok
+test_explicit_alias_for_relocated_project (test_memory_bridge.MemoryBridgeTests.test_explicit_alias_for_relocated_project) ... ok
+test_external_symlink_sources_are_not_read_or_archived (test_memory_bridge.MemoryBridgeTests.test_external_symlink_sources_are_not_read_or_archived) ... ok
+test_handoff_archive_survives_worktree_removal (test_memory_bridge.MemoryBridgeTests.test_handoff_archive_survives_worktree_removal) ... Preparing worktree (detached HEAD c49b6e7)
+ok
+test_handoff_survives_many_memory_aliases_and_context_is_bounded (test_memory_bridge.MemoryBridgeTests.test_handoff_survives_many_memory_aliases_and_context_is_bounded) ... ok
+test_missing_index_exposes_small_file_set (test_memory_bridge.MemoryBridgeTests.test_missing_index_exposes_small_file_set) ... ok
+test_nested_git_and_worktree_find_original_memory (test_memory_bridge.MemoryBridgeTests.test_nested_git_and_worktree_find_original_memory) ... Preparing worktree (detached HEAD c49b6e7)
+ok
+test_no_fuzzy_or_parent_project_fallback (test_memory_bridge.MemoryBridgeTests.test_no_fuzzy_or_parent_project_fallback) ... ok
+test_nongit_exact_project_and_no_copy (test_memory_bridge.MemoryBridgeTests.test_nongit_exact_project_and_no_copy) ... ok
+test_readonly_capture_failure_does_not_lose_memory_discovery (test_memory_bridge.MemoryBridgeTests.test_readonly_capture_failure_does_not_lose_memory_discovery) ... ok
+test_session_start_nongit_has_context_without_learning_marker (test_memory_bridge.MemoryBridgeTests.test_session_start_nongit_has_context_without_learning_marker) ... ok
+test_existing_profile_and_native_trust_are_preserved (test_system.InstallerTests.test_existing_profile_and_native_trust_are_preserved) ... ok
+test_failure_restores_original_targets (test_system.InstallerTests.test_failure_restores_original_targets) ... ok
+test_install_idempotent_and_rollback_preserves_symlink (test_system.InstallerTests.test_install_idempotent_and_rollback_preserves_symlink) ... ok
+test_legacy_guidance_keeps_interleaved_personal_section (test_system.InstallerTests.test_legacy_guidance_keeps_interleaved_personal_section) ... ok
+test_legacy_guidance_replacement_keeps_trailing_personal_content (test_system.InstallerTests.test_legacy_guidance_replacement_keeps_trailing_personal_content) ... ok
+test_plan_no_writes (test_system.InstallerTests.test_plan_no_writes) ... ok
+test_rollback_refuses_newer_edits_without_partial_restore (test_system.InstallerTests.test_rollback_refuses_newer_edits_without_partial_restore) ... ok
+test_symlink_parent_outside_home_refused (test_system.InstallerTests.test_symlink_parent_outside_home_refused) ... ok
+test_ancestry_read_error_preserves_cursor (test_system.LifecycleTests.test_ancestry_read_error_preserves_cursor) ... ok
+test_first_observation_does_not_import_history (test_system.LifecycleTests.test_first_observation_does_not_import_history) ... ok
+test_git_log_failure_preserves_cursor (test_system.LifecycleTests.test_git_log_failure_preserves_cursor) ... ok
+test_hook_json_contract_and_malformed_input (test_system.LifecycleTests.test_hook_json_contract_and_malformed_input) ... ok
+test_large_batch_resumes_without_losing_commits (test_system.LifecycleTests.test_large_batch_resumes_without_losing_commits) ... ok
+test_nongit_and_unsupported_events_no_state (test_system.LifecycleTests.test_nongit_and_unsupported_events_no_state) ... ok
+test_rewritten_history_rebaselines (test_system.LifecycleTests.test_rewritten_history_rebaselines) ... ok
+test_source_reference_drift_detected (test_system.LifecycleTests.test_source_reference_drift_detected) ... ok
+test_unborn_repo_first_commit_and_deduplication (test_system.LifecycleTests.test_unborn_repo_first_commit_and_deduplication) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 2.074s
+
+OK

@@ -1,0 +1,18 @@
+{
+  "returncode": 1,
+  "response_seen": false,
+  "events": [
+    {
+      "type": "error",
+      "message": "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-6-astra' model requires a newer version of Codex. Please upgrade to the latest app or CLI and try again.\"}}"
+    },
+    {
+      "type": "turn.failed",
+      "error": {
+        "message": "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-6-astra' model requires a newer version of Codex. Please upgrade to the latest app or CLI and try again.\"}}"
+      }
+    }
+  ],
+  "hook_warning": false,
+  "stderr_tail": "..' must resolve under plugin assets/\n2026-09-10T11:52:28.466484Z  WARN codex_core_plugins::manifest: ignoring hooks: expected a string, string array, object, or object array; found object\n2026-09-10T11:52:28.467227Z  WARN codex_core_plugins::manifest: ignoring hooks: expected a string, string array, object, or object array; found object\n2026-09-10T11:52:28.481425Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-09-10T11:52:28.511804Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-09-10T11:52:28.577138Z  WARN codex_models_manager::model_info: Unknown model gpt-6-astra is used. This will use fallback model metadata.\n2026-09-10T11:52:28.605780Z  WARN codex_models_manager::model_info: Unknown model gpt-6-astra is used. This will use fallback model metadata.\n2026-09-10T11:52:29.626774Z  WARN codex_core::session_startup_prewarm: startup websocket prewarm setup failed: {\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-6-astra' model requires a newer version of Codex. Please upgrade to the latest app or CLI and try again.\"}}\n"
+}

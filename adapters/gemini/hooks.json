@@ -1,0 +1,19 @@
+{
+  "comad-gemini-lifecycle": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 \"$HOME/.gemini/hooks/comad-gemini/lifecycle.py\"",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 \"$HOME/.gemini/hooks/comad-gemini/lifecycle.py\"",
+        "timeout": 10
+      }
+    ]
+  }
+}

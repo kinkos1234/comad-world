@@ -1,0 +1,102 @@
+[
+  {
+    "skill": "comad-app-prototype",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-evolve",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-handoff",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-image",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-infographic",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-init-project",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-learn",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-memory",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-motion",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-parallel",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-pptx",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-promote",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-qa-evidence",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-recall",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-sdd",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-second-opinion",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-sync",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "comad-taste",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "harness-report",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "prompt-enhancer",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  }
+]

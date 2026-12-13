@@ -1,0 +1,30 @@
+{
+  "status": "plan",
+  "home": "~/.codex",
+  "changes": [
+    {
+      "path": "AGENTS.md",
+      "reason": "Replace legacy Comad rules; preserve other guidance"
+    },
+    {
+      "path": "hooks.json",
+      "reason": "Replace Comad-guard handlers; preserve other hooks"
+    },
+    {
+      "path": "hooks/comad-astra/lifecycle.py",
+      "reason": "Install native metadata-only lifecycle"
+    },
+    {
+      "path": "hooks/comad-astra/memory_bridge.py",
+      "reason": "Connect project memory and durable handoffs"
+    },
+    {
+      "path": "skills/comad-handoff",
+      "reason": "Install standalone Astra skill"
+    },
+    {
+      "path": "skills/comad-memory",
+      "reason": "Install standalone Astra skill"
+    }
+  ]
+}

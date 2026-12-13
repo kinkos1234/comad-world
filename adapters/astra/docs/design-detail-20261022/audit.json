@@ -1,0 +1,15 @@
+{
+  "baseline_written": false,
+  "files": 109,
+  "drift": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      "CLAUDE.md",
+      "agents/comad-sleep.md",
+      "rules/guard-scope-discipline.md",
+      "skills/comad-taste/SKILL.md"
+    ]
+  },
+  "reference_issues": []
+}

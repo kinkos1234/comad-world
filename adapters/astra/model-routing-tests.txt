@@ -1,0 +1,89 @@
+test_brand_rejects_symlink (test_creative_completion.CreativeCompletionTests.test_brand_rejects_symlink) ... ok
+test_brand_requires_current_asset_reviews_and_deterministic_archive (test_creative_completion.CreativeCompletionTests.test_brand_requires_current_asset_reviews_and_deterministic_archive) ... ok
+test_foresight_unknown_source_rejected (test_creative_completion.CreativeCompletionTests.test_foresight_unknown_source_rejected) ... ok
+test_scaffold_rejects_symlink_components_before_writing (test_creative_completion.CreativeCompletionTests.test_scaffold_rejects_symlink_components_before_writing) ... ok
+test_sound_provenance_filters_and_foreign_catalog_protection (test_creative_completion.CreativeCompletionTests.test_sound_provenance_filters_and_foreign_catalog_protection) ... ok
+test_categories (test_devops_completion.HealerTests.test_categories) ... ok
+test_collect_exact_attempt_and_plan (test_devops_completion.HealerTests.test_collect_exact_attempt_and_plan) ... ok
+test_custom_budget_and_expired_claim_recovery (test_devops_completion.HealerTests.test_custom_budget_and_expired_claim_recovery) ... ok
+test_dedup_and_bounded_retry (test_devops_completion.HealerTests.test_dedup_and_bounded_retry) ... ok
+test_gh_errors_not_silent_success (test_devops_completion.HealerTests.test_gh_errors_not_silent_success) ... ok
+test_poll_age_and_completed_filter (test_devops_completion.HealerTests.test_poll_age_and_completed_filter) ... ok
+test_prepare_checks_commit_and_destination (test_devops_completion.HealerTests.test_prepare_checks_commit_and_destination) ... ok
+test_collect_pinned_diff_and_report (test_devops_completion.ReviewTests.test_collect_pinned_diff_and_report) ... ok
+test_corrupt_marker_is_retried (test_devops_completion.ReviewTests.test_corrupt_marker_is_retried) ... ok
+test_size_limit_and_partial_no_approval (test_devops_completion.ReviewTests.test_size_limit_and_partial_no_approval) ... ok
+test_stale_collect_rejected (test_devops_completion.ReviewTests.test_stale_collect_rejected) ... ok
+test_stale_findings_cannot_be_relabelled (test_devops_completion.ReviewTests.test_stale_findings_cannot_be_relabelled) ... ok
+test_claude_symlink_and_traversal_rejected (test_dream.DreamTests.test_claude_symlink_and_traversal_rejected) ... ok
+test_compression_plan_keeps_original_history (test_dream.DreamTests.test_compression_plan_keeps_original_history) ... ok
+test_duplicates_index_archive_restore (test_dream.DreamTests.test_duplicates_index_archive_restore) ... ok
+test_failure_rolls_back (test_dream.DreamTests.test_failure_rolls_back) ... ok
+test_limits (test_dream.DreamTests.test_limits) ... ok
+test_long_notes_are_preserved_for_semantic_review (test_dream.DreamTests.test_long_notes_are_preserved_for_semantic_review) ... ok
+test_mid_apply_edit_is_not_deleted (test_dream.DreamTests.test_mid_apply_edit_is_not_deleted) ... ok
+test_semantic_plan_preserves_original_and_maps_links (test_dream.DreamTests.test_semantic_plan_preserves_original_and_maps_links) ... ok
+test_space_name_index_is_idempotent (test_dream.DreamTests.test_space_name_index_is_idempotent) ... ok
+test_stale_plan_rejected (test_dream.DreamTests.test_stale_plan_rejected) ... ok
+test_wikilink_and_targeted_index_repair (test_dream.DreamTests.test_wikilink_and_targeted_index_repair) ... ok
+test_disabled_and_sessionstart_do_not_run (test_dream_hook.DreamHookTests.test_disabled_and_sessionstart_do_not_run) ... ok
+test_failure_does_not_block_stop (test_dream_hook.DreamHookTests.test_failure_does_not_block_stop) ... ok
+test_nonobject_config_defers_instead_of_crashing (test_dream_hook.DreamHookTests.test_nonobject_config_defers_instead_of_crashing) ... ok
+test_real_stop_engine_and_review_context (test_dream_hook.DreamHookTests.test_real_stop_engine_and_review_context) ... ok
+test_stop_runs_maintenance_independent_of_git (test_dream_hook.DreamHookTests.test_stop_runs_maintenance_independent_of_git) ... ok
+test_atomic_idempotent_import (test_knowledge_completion.KnowledgeTests.test_atomic_idempotent_import) ... ok
+test_graph_bounds_cycles_and_conflict (test_knowledge_completion.KnowledgeTests.test_graph_bounds_cycles_and_conflict) ... ok
+test_local_provider_refuses_redirect (test_knowledge_completion.KnowledgeTests.test_local_provider_refuses_redirect) ... ok
+test_semantic_model_cache_and_unavailable (test_knowledge_completion.KnowledgeTests.test_semantic_model_cache_and_unavailable) ... ok
+test_stale_scope_and_quote (test_knowledge_completion.KnowledgeTests.test_stale_scope_and_quote) ... ok
+test_deferred_revisit_preserves_history (test_knowledge_completion.LearningTests.test_deferred_revisit_preserves_history) ... ok
+test_resolution_idempotent_immutable_conflict (test_knowledge_completion.LearningTests.test_resolution_idempotent_immutable_conflict) ... ok
+test_retained_requires_real_lesson_and_commit (test_knowledge_completion.LearningTests.test_retained_requires_real_lesson_and_commit) ... ok
+test_changed_handoff_does_not_overwrite_older_archive (test_memory_bridge.MemoryBridgeTests.test_changed_handoff_does_not_overwrite_older_archive) ... ok
+test_context_contains_paths_not_untrusted_memory_text (test_memory_bridge.MemoryBridgeTests.test_context_contains_paths_not_untrusted_memory_text) ... ok
+test_entrypoint_observation_failure_keeps_context (test_memory_bridge.MemoryBridgeTests.test_entrypoint_observation_failure_keeps_context) ... ok
+test_explicit_alias_for_relocated_project (test_memory_bridge.MemoryBridgeTests.test_explicit_alias_for_relocated_project) ... ok
+test_external_symlink_sources_are_not_read_or_archived (test_memory_bridge.MemoryBridgeTests.test_external_symlink_sources_are_not_read_or_archived) ... ok
+test_handoff_archive_survives_worktree_removal (test_memory_bridge.MemoryBridgeTests.test_handoff_archive_survives_worktree_removal) ... Preparing worktree (detached HEAD 192737e)
+ok
+test_handoff_survives_many_memory_aliases_and_context_is_bounded (test_memory_bridge.MemoryBridgeTests.test_handoff_survives_many_memory_aliases_and_context_is_bounded) ... ok
+test_missing_index_exposes_small_file_set (test_memory_bridge.MemoryBridgeTests.test_missing_index_exposes_small_file_set) ... ok
+test_nested_git_and_worktree_find_original_memory (test_memory_bridge.MemoryBridgeTests.test_nested_git_and_worktree_find_original_memory) ... Preparing worktree (detached HEAD 192737e)
+ok
+test_no_fuzzy_or_parent_project_fallback (test_memory_bridge.MemoryBridgeTests.test_no_fuzzy_or_parent_project_fallback) ... ok
+test_nongit_exact_project_and_no_copy (test_memory_bridge.MemoryBridgeTests.test_nongit_exact_project_and_no_copy) ... ok
+test_readonly_capture_failure_does_not_lose_memory_discovery (test_memory_bridge.MemoryBridgeTests.test_readonly_capture_failure_does_not_lose_memory_discovery) ... ok
+test_session_start_nongit_has_context_without_learning_marker (test_memory_bridge.MemoryBridgeTests.test_session_start_nongit_has_context_without_learning_marker) ... ok
+test_crlf_metadata (test_memory_index.MemoryIndexTests.test_crlf_metadata) ... ok
+test_literal_queries_and_abort_preserves_cache (test_memory_index.MemoryIndexTests.test_literal_queries_and_abort_preserves_cache) ... ok
+test_updates_deletions_empty_and_trace (test_memory_index.MemoryIndexTests.test_updates_deletions_empty_and_trace) ... ok
+test_external_post_mode_rejected (test_monitor.MonitorTests.test_external_post_mode_rejected) ... ok
+test_partial_poll_is_not_reported_success (test_monitor.MonitorTests.test_partial_poll_is_not_reported_success) ... ok
+test_weekly_once_after_monday_nine (test_monitor.MonitorTests.test_weekly_once_after_monday_nine) ... ok
+test_existing_profile_and_native_trust_are_preserved (test_system.InstallerTests.test_existing_profile_and_native_trust_are_preserved) ... ok
+test_failure_restores_original_targets (test_system.InstallerTests.test_failure_restores_original_targets) ... ok
+test_generated_skill_bytecode_does_not_trigger_reinstall (test_system.InstallerTests.test_generated_skill_bytecode_does_not_trigger_reinstall) ... ok
+test_install_idempotent_and_rollback_preserves_symlink (test_system.InstallerTests.test_install_idempotent_and_rollback_preserves_symlink) ... ok
+test_legacy_guidance_keeps_interleaved_personal_section (test_system.InstallerTests.test_legacy_guidance_keeps_interleaved_personal_section) ... ok
+test_legacy_guidance_replacement_keeps_trailing_personal_content (test_system.InstallerTests.test_legacy_guidance_replacement_keeps_trailing_personal_content) ... ok
+test_model_edit_preserves_prompt_examples (test_system.InstallerTests.test_model_edit_preserves_prompt_examples) ... ok
+test_plan_no_writes (test_system.InstallerTests.test_plan_no_writes) ... ok
+test_rollback_refuses_newer_edits_without_partial_restore (test_system.InstallerTests.test_rollback_refuses_newer_edits_without_partial_restore) ... ok
+test_symlink_parent_outside_home_refused (test_system.InstallerTests.test_symlink_parent_outside_home_refused) ... ok
+test_task_routing_preserves_roles_and_rolls_back (test_system.InstallerTests.test_task_routing_preserves_roles_and_rolls_back) ... ok
+test_ancestry_read_error_preserves_cursor (test_system.LifecycleTests.test_ancestry_read_error_preserves_cursor) ... ok
+test_first_observation_does_not_import_history (test_system.LifecycleTests.test_first_observation_does_not_import_history) ... ok
+test_git_log_failure_preserves_cursor (test_system.LifecycleTests.test_git_log_failure_preserves_cursor) ... ok
+test_hook_json_contract_and_malformed_input (test_system.LifecycleTests.test_hook_json_contract_and_malformed_input) ... ok
+test_large_batch_resumes_without_losing_commits (test_system.LifecycleTests.test_large_batch_resumes_without_losing_commits) ... ok
+test_nongit_and_unsupported_events_no_state (test_system.LifecycleTests.test_nongit_and_unsupported_events_no_state) ... ok
+test_rewritten_history_rebaselines (test_system.LifecycleTests.test_rewritten_history_rebaselines) ... ok
+test_source_reference_drift_detected (test_system.LifecycleTests.test_source_reference_drift_detected) ... ok
+test_unborn_repo_first_commit_and_deduplication (test_system.LifecycleTests.test_unborn_repo_first_commit_and_deduplication) ... ok
+test_examples_are_not_dependency_links (test_system.ReferenceAuditTests.test_examples_are_not_dependency_links) ... ok
+test_indented_fences_and_longer_close (test_system.ReferenceAuditTests.test_indented_fences_and_longer_close) ... ok
+
+----------------------------------------------------------------------
+Ran 82 tests in 2.828s
+
+OK

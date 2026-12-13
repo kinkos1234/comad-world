@@ -1,0 +1,18 @@
+{
+  "default_model": "gpt-6-astra",
+  "profile": {
+    "model": "gpt-6-astra",
+    "model_reasoning_effort": "medium"
+  },
+  "remaining_package_changes": 0,
+  "hook_events": [
+    "SessionStart",
+    "Stop"
+  ],
+  "hook_trust": "not probed; review /hooks",
+  "observed_handler_invocations": {},
+  "memory_bridge_installed": true,
+  "global_guidance_shadowed": false,
+  "state": "~/.codex/.comad/astra",
+  "claude_runtime_writes": false
+}

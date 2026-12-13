@@ -179,10 +179,23 @@ else
     echo "    cd brain && docker compose up -d && bun install && bun run setup"
 fi
 
-# ─── Step 5b: loopy-era harness (optional) ───
-if [ -d "$ROOT_DIR/loopy-era" ]; then
+# ─── Step 5b: Frontier-Lean Cross-Client Adapters (Claude · Codex · Antigravity) ───
+if [ -f "$ROOT_DIR/adapters/install-all.py" ]; then
     echo ""
-    read -p "  Install always-on loopy-era harness (3 LaunchAgents)? (y/N): " install_loopy
+    read -p "  Sync Frontier-Lean cross-client harness (Claude Code, Codex, Antigravity)? (Y/n): " install_adapters
+    if [ "${install_adapters:-Y}" != "n" ] && [ "${install_adapters:-Y}" != "N" ]; then
+        python3 "$ROOT_DIR/adapters/install-all.py" --apply
+        python3 "$ROOT_DIR/adapters/install-all.py" --doctor
+        info "Frontier-Lean 3-client harness synced and verified"
+    else
+        echo "  Skipping cross-client harness sync. Run later: python3 adapters/install-all.py --apply"
+    fi
+fi
+
+# Legacy loopy-era LaunchAgents are retired under Frontier-Lean v2.0; opt in explicitly via --legacy-loopy only.
+if [ "${1:-}" = "--legacy-loopy" ] && [ -d "$ROOT_DIR/loopy-era" ]; then
+    echo ""
+    read -p "  Install legacy loopy-era harness (LaunchAgents)? (y/N): " install_loopy
     if [ "$install_loopy" = "y" ] || [ "$install_loopy" = "Y" ]; then
         mkdir -p "$HOME/.comad/loopy-era/logs" \
                  "$HOME/.comad/loopy-era/pending" \

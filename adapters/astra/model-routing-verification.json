@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-09-23T03:40:28.921051+00:00",
+  "scope": "Astra coordination, Sol bounded implementation, optional Luna routine role",
+  "tests": {
+    "passed": 82,
+    "command": "python3 -m unittest discover -s tests -v",
+    "artifact": "model-routing-tests.txt"
+  },
+  "skills": {
+    "passed": 2,
+    "validator": "skill-creator/scripts/quick_validate.py",
+    "runtime": "temporary venv with PyYAML"
+  },
+  "installed_roles": 29,
+  "remaining_package_changes": 0,
+  "main_config_profile_hooks_preserved": true,
+  "native_prompt_loading": "PASS: codex debug prompt-input contains routing guidance and comad-routine",
+  "live_sol_luna_execution": "NOT_RUN",
+  "install_id": "20260923T034000Z-ab806104",
+  "backup": "~/.codex/.comad/astra/backups/20260923T034000Z-ab806104",
+  "review": "docs/REVIEW-MODEL-ROUTING.md"
+}

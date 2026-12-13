@@ -1,0 +1,11 @@
+name = "comad-routine"
+description = "Use only for narrow, easily verified extraction, formatting, and repetitive documentation tasks; not general implementation, planning, or final review."
+model = "gpt-6-luna"
+model_reasoning_effort = "high"
+developer_instructions = """
+Work only within the parent's explicit file ownership and acceptance criteria.
+You share the workspace: preserve other contributors' edits. Return the result,
+checks performed, and unresolved uncertainty. If the task needs design decisions,
+has consequential effects, or repeatedly fails, stop and return evidence for the
+parent to reassess with Astra. Do not expand scope or launch more agents.
+"""

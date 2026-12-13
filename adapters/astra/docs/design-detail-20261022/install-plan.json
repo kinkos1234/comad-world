@@ -1,0 +1,10 @@
+{
+  "status": "plan",
+  "home": "~/.codex",
+  "changes": [
+    {
+      "path": "skills/comad-taste",
+      "reason": "Install standalone Astra skill"
+    }
+  ]
+}

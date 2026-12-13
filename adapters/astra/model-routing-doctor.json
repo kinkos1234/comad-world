@@ -1,0 +1,37 @@
+{
+  "default_model": "gpt-6-astra",
+  "profile": {
+    "model": "gpt-6-astra",
+    "model_reasoning_effort": "medium"
+  },
+  "remaining_package_changes": 0,
+  "hook_events": [
+    "SessionStart",
+    "Stop"
+  ],
+  "hook_trust": "not probed; review /hooks",
+  "observed_handler_invocations": {
+    "SessionStart": {
+      "event": "SessionStart",
+      "observed_at": "2026-09-23T02:49:48.582404+00:00",
+      "cwd": "~/Programmer",
+      "session_context_present": true,
+      "source": "startup",
+      "context_returned": true,
+      "note": "Local handler invocation observed; this does not authenticate a desktop dispatch or hook trust."
+    },
+    "Stop": {
+      "event": "Stop",
+      "observed_at": "2026-09-23T02:50:38.307991+00:00",
+      "cwd": "~/Programmer",
+      "session_context_present": true,
+      "source": null,
+      "context_returned": false,
+      "note": "Local handler invocation observed; this does not authenticate a desktop dispatch or hook trust."
+    }
+  },
+  "memory_bridge_installed": true,
+  "global_guidance_shadowed": false,
+  "state": "~/.codex/.comad/astra",
+  "claude_runtime_writes": false
+}

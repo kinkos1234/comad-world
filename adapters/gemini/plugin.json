@@ -1,0 +1,14 @@
+{
+  "name": "comad-world",
+  "displayName": "Comad World (Gemini 4 + pstack)",
+  "version": "2.0.0",
+  "description": "Comad World environment for Gemini 4 with 3-Way Memory Bridge (Claude/Codex/Gemini), pstack engineering rigor, Trust Pyramid verification, 8 subagents, and 34 skills.",
+  "author": {
+    "name": "Comad"
+  },
+  "suggestedPrompts": [
+    "이어서 해줘 — 현재 프로젝트의 Claude/Codex/Gemini 메모리와 최신 인수인계를 확인하고 작업을 재개해줘",
+    "comad-poteto-mode로 이 작업의 핵심 데이터 구조를 먼저 잡고 실행 검증과 함께 구현해줘",
+    "comad-verify-gen으로 이 저장소의 실행 검증 스킬(verify-app)과 Feature Map을 생성하고 증명해줘"
+  ]
+}
